@@ -6,12 +6,12 @@ This Machine Learning project is a pipeline for semantic segmentation for MRI.
 
 ## 1. Repository tree
 * 📁 aorta_analysis
-    * 📁 datasets
+    * 📁 [datasets](https://github.com/MalondaClement/aorta_analysis/wiki/Datasets)
         * 📄 irm.py
         * 📄 irm_seg.py
-    * 📁 models
+    * 📁 [models](https://github.com/MalondaClement/aorta_analysis/wiki/Models)
         * 📄 utils.py
-    * 📁 utils
+    * 📁 [utils](https://github.com/MalondaClement/aorta_analysis/wiki/Utils)
         * 📄 metrics.py
         * 📄 plots.py
     * 📄 main.py
