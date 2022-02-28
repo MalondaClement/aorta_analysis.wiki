@@ -2,7 +2,7 @@
 
 ## MRI Segmentation 🫀
 
-#### Constructor
+### Constructor
 ```python
 class datasets.irm_seg.IRM_SEG(self, images_dir, labels_dir, transform=None, target_transform=None)
 ```
@@ -14,10 +14,10 @@ class datasets.irm_seg.IRM_SEG(self, images_dir, labels_dir, transform=None, tar
 * __transforms__ (`torchvision.transforms`) - transformation that must be apply on images (e.g. `torchvision.transforms.ToTensor`)
 * __target_transform__ -
 
-##### Returns
+#### Returns
 * Return an instance of `datasets.irm_seg.IRM_SEG` for a specific split (train, test or val).
 
-##### Return type
+#### Return type
 
 * `datasets.irm_seg.IRM_SEG` --> `torch.utils.data.Dataset`
 
@@ -26,10 +26,10 @@ class datasets.irm_seg.IRM_SEG(self, images_dir, labels_dir, transform=None, tar
 ```python
 __len__(self)
 ```
-##### Returns
+#### Returns
 * Retruns the number of slices in the split
 
-##### Return type
+#### Return type
 * `int`
 
 ```python
@@ -38,8 +38,8 @@ __getitem__(self, idx)
 #### Parameters
 * __idx__ (`int`) -
 
-##### Returns
+#### Returns
 * Returns image and label of index `idx`. Used by `torch.utils.data.DataLoader`.
 
-##### Return type
+#### Return type
 * `tuple`
